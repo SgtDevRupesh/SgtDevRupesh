@@ -1,5 +1,5 @@
-<img src="metrics/hero.svg?v=6f501ad0" alt="Rupesh Prasad, Developer" width="100%">
-<img src="metrics/stats.svg?v=abc7c8ec" alt="Lines written, commits, pull requests and repositories" width="100%">
+<img src="metrics/hero.svg?v=b3f03c65" alt="Rupesh Prasad, Developer" width="100%">
+<img src="metrics/stats.svg?v=9465c151" alt="Lines written, commits, pull requests and repositories" width="100%">
 <img src="metrics/biggest.svg?v=2344f71f" alt="Biggest contributions by lines written" width="100%">
-<img src="metrics/mid.svg?v=917184eb" alt="Recent work and top languages" width="100%">
-<img src="metrics/bottom.svg?v=d0faf39c" alt="This year's contributions and teams" width="100%">
+<img src="metrics/mid.svg?v=2bc8b338" alt="Recent work and top languages" width="100%">
+<img src="metrics/bottom.svg?v=f3d4b046" alt="This year's contributions and teams" width="100%">
